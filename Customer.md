@@ -1,0 +1,3 @@
+As a customer i want login to website so that i can order product..
+
+As a customer i want to login to check whether product is available or not...
