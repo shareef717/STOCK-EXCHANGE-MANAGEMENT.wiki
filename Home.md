@@ -1,0 +1,1 @@
+Welcome to the STOCK-EXCHANGE-MANAGEMENT wiki!
