@@ -1,0 +1,3 @@
+As a data base I have access so that i can request access for selected product..
+
+As a data base I have access so that i can request can check whether product is available or not....
